@@ -2,4 +2,4 @@
 :HL["/k-electronics/_next/static/chunks/0u6fwqscnx47u.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"TuZY8a_JHcWWae_2h9bWw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Zc7C7-ObysoJeSQij4EtT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
